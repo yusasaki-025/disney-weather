@@ -4183,5 +4183,28 @@
         "wbgtError": null
       }
     }
+  },
+  "2026-12-04": {
+    "actualMaxWind": 6.6,
+    "actualMaxTemp": 16.8,
+    "actualMaxWbgt": null,
+    "forecasts": {
+      "jma": {
+        "predictedMaxWind": null,
+        "windError": null,
+        "predictedMaxTemp": null,
+        "tempError": null,
+        "predictedMaxWbgt": null,
+        "wbgtError": null
+      },
+      "open-meteo": {
+        "predictedMaxWind": 18.7,
+        "windError": 12.1,
+        "predictedMaxTemp": 15,
+        "tempError": 1.8,
+        "predictedMaxWbgt": 17.151306729689768,
+        "wbgtError": null
+      }
+    }
   }
 }

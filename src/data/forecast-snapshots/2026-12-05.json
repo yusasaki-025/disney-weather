@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T12:16:19.693+09:00",
+  "sources": {
+    "jma": {
+      "2026-12-05": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 18,
+        "wbgtMax": null
+      },
+      "2026-12-06": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 70,
+        "tempMax": 16,
+        "wbgtMax": null
+      },
+      "2026-12-07": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 80,
+        "tempMax": 16,
+        "wbgtMax": null
+      },
+      "2026-12-08": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 60,
+        "tempMax": 16,
+        "wbgtMax": null
+      },
+      "2026-12-09": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 40,
+        "tempMax": 15,
+        "wbgtMax": null
+      },
+      "2026-12-10": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 60,
+        "tempMax": 14,
+        "wbgtMax": null
+      },
+      "2026-12-11": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 40,
+        "tempMax": 14,
+        "wbgtMax": null
+      },
+      "2026-12-12": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 40,
+        "tempMax": 13,
+        "wbgtMax": null
+      }
+    },
+    "open-meteo": {
+      "2026-12-05": {
+        "gustMax": 6.3,
+        "windMax": 2.69,
+        "popMax": 0,
+        "tempMax": 15.2,
+        "wbgtMax": 16.622987659449727
+      },
+      "2026-12-06": {
+        "gustMax": 8.1,
+        "windMax": 5.95,
+        "popMax": 65,
+        "tempMax": 17.9,
+        "wbgtMax": 21.40697235459057
+      },
+      "2026-12-07": {
+        "gustMax": 9.6,
+        "windMax": 4.3,
+        "popMax": 91,
+        "tempMax": 13.1,
+        "wbgtMax": 16.372153892807255
+      },
+      "2026-12-08": {
+        "gustMax": 8,
+        "windMax": 3.56,
+        "popMax": 76,
+        "tempMax": 16.6,
+        "wbgtMax": 19.05601623841955
+      },
+      "2026-12-09": {
+        "gustMax": 6.6,
+        "windMax": 3.13,
+        "popMax": 80,
+        "tempMax": 14.2,
+        "wbgtMax": 16.03929946283714
+      },
+      "2026-12-10": {
+        "gustMax": 10.6,
+        "windMax": 4.65,
+        "popMax": 87,
+        "tempMax": 10.7,
+        "wbgtMax": 13.453792779719823
+      },
+      "2026-12-11": {
+        "gustMax": 9.1,
+        "windMax": 4.16,
+        "popMax": 55,
+        "tempMax": 11.9,
+        "wbgtMax": 14.7604870111216
+      },
+      "2026-12-12": {
+        "gustMax": 8.5,
+        "windMax": 3.99,
+        "popMax": 78,
+        "tempMax": 11.8,
+        "wbgtMax": 14.381197845201212
+      },
+      "2026-12-13": {
+        "gustMax": 8.4,
+        "windMax": 3.61,
+        "popMax": 67,
+        "tempMax": 14.3,
+        "wbgtMax": 16.691550199612745
+      },
+      "2026-12-14": {
+        "gustMax": 11.4,
+        "windMax": 4.97,
+        "popMax": 41,
+        "tempMax": 11.1,
+        "wbgtMax": 12.51188826490821
+      },
+      "2026-12-15": {
+        "gustMax": 11.4,
+        "windMax": 4.81,
+        "popMax": 29,
+        "tempMax": 8.8,
+        "wbgtMax": 11.08024855327403
+      },
+      "2026-12-16": {
+        "gustMax": 9,
+        "windMax": 3.52,
+        "popMax": 24,
+        "tempMax": 8,
+        "wbgtMax": 10.88638836576019
+      },
+      "2026-12-17": {
+        "gustMax": 6.2,
+        "windMax": 2.13,
+        "popMax": 25,
+        "tempMax": 6.6,
+        "wbgtMax": 9.748050485356147
+      },
+      "2026-12-18": {
+        "gustMax": 6.1,
+        "windMax": 1.99,
+        "popMax": 18,
+        "tempMax": 7.7,
+        "wbgtMax": 11.39959782815014
+      },
+      "2026-12-19": {
+        "gustMax": 17.2,
+        "windMax": 7.66,
+        "popMax": 29,
+        "tempMax": 12.4,
+        "wbgtMax": 11.942987176932887
+      },
+      "2026-12-20": {
+        "gustMax": 3,
+        "windMax": 3.71,
+        "popMax": 33,
+        "tempMax": 10,
+        "wbgtMax": 12.69357522165558
+      }
+    }
+  }
+}
