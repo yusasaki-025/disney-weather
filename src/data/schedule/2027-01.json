@@ -1,0 +1,6311 @@
+{
+  "month": "2027-01",
+  "fetchedAt": "2026-12-09T20:05:00+09:00",
+  "source": "Cowork Chrome MCP 経由で公式サイト (tokyodisneyresort.jp) の tdl/tds daily calendar を取得",
+  "note": "1/1〜1/31 (31日分) を新規取得。正月限定パレード「ニューデイ、ニュードリームス」(両パーク 20:30、priority=high) と「ニューイヤーズ･グリーティング」(両パーク) は 1/11 まで。スカイ･フル･オブ･カラーズは 1/12 から両パークで再開 (20:25)。TDL は 1/13 から「ミニー＠ファンダーランド」と「シンデレラ城の環境演出（ミニーのファンダーランド）」が始まる (いずれも既存の分類で medium/show-unknown)。TDS のビリーヴ！～シー･オブ･ドリームス～は 1/5 で掲載終了。早閉め : 1/22 は TDS が 18:30 閉園 (夜の演目なし)、1/28 は両パークとも 19:00 閉園 (TDL はエレクトリカルパレードが 17:40、スカイ･フル･オブ･カラーズなし / TDS は夜の演目なし)。ミッキーのレインボー･ルアウは全日掲載。12月分は 12/9〜12/31 を再取得し、既存データと全日一致したため変更なし。",
+  "days": {
+    "2027-01-01": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "20:15",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ビリーヴ！～シー･オブ･ドリームス～",
+            "times": [
+              "19:30"
+            ],
+            "priority": "low",
+            "kind": "show-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-02": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "20:15",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ビリーヴ！～シー･オブ･ドリームス～",
+            "times": [
+              "19:30"
+            ],
+            "priority": "low",
+            "kind": "show-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-03": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "20:15",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ビリーヴ！～シー･オブ･ドリームス～",
+            "times": [
+              "19:30"
+            ],
+            "priority": "low",
+            "kind": "show-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-04": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "20:15",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ビリーヴ！～シー･オブ･ドリームス～",
+            "times": [
+              "19:30"
+            ],
+            "priority": "low",
+            "kind": "show-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-05": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "20:15",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ビリーヴ！～シー･オブ･ドリームス～",
+            "times": [
+              "19:30"
+            ],
+            "priority": "low",
+            "kind": "show-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-06": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-07": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-08": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-09": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-10": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:20",
+              "15:25"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:20"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:00"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:50",
+              "13:05",
+              "14:20",
+              "16:10",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:45",
+              "12:10",
+              "13:35",
+              "15:40",
+              "17:05"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "10:50",
+              "12:15",
+              "14:10",
+              "16:15",
+              "17:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-11": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "10:15",
+              "14:20"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "12:15"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "18:55"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:40",
+              "12:55",
+              "14:10",
+              "16:00",
+              "17:15"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:50",
+              "12:15",
+              "13:40",
+              "15:45",
+              "17:10"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "17:00",
+              "18:25",
+              "19:50"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ニューデイ、ニュードリームス",
+            "times": [
+              "20:30"
+            ],
+            "priority": "high",
+            "kind": "parade-night",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "10:35",
+              "14:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ニューイヤーズ･グリーティング",
+            "times": [
+              "11:40",
+              "15:15"
+            ],
+            "priority": "high",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "11:00",
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-12": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "10:50",
+              "12:15",
+              "13:40",
+              "15:45",
+              "17:10"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-13": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "11:05",
+              "12:30",
+              "13:55",
+              "16:00",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-14": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "11:05",
+              "12:30",
+              "13:55",
+              "16:00",
+              "17:25"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-15": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-16": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-17": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-18": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-19": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-20": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-21": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-22": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "18:30",
+        "shows": [
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:45",
+              "14:30",
+              "16:50"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-23": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-24": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-25": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-26": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-27": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-28": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "19:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "10:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "14:15"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "17:40"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "11:25",
+              "12:40",
+              "13:55",
+              "15:45",
+              "17:00"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "11:35",
+              "13:00",
+              "15:05",
+              "16:30"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "19:00",
+        "shows": [
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "10:55",
+              "12:40",
+              "15:00",
+              "16:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "12:25",
+              "13:50",
+              "15:55",
+              "17:20"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-29": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-30": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    },
+    "2027-01-31": {
+      "TDL": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "ミニー＠ファンダーランド",
+            "times": [
+              "13:00"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "シンデレラ城の環境演出（ミニーのファンダーランド）",
+            "times": [
+              "18:00",
+              "18:15",
+              "18:30",
+              "18:45",
+              "20:45"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": []
+          },
+          {
+            "name": "ディズニー･ハーモニー･イン･カラー",
+            "times": [
+              "15:45"
+            ],
+            "priority": "medium",
+            "kind": "parade-day",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "東京ディズニーランド･エレクトリカルパレード･ドリームライツ",
+            "times": [
+              "19:25"
+            ],
+            "priority": "low",
+            "kind": "parade-night",
+            "tags": [
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "ジャンボリミッキー！レッツ･ダンス！",
+            "times": [
+              "12:45",
+              "14:00",
+              "15:15",
+              "17:10",
+              "18:25"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付"
+            ]
+          },
+          {
+            "name": "ミッキーのレインボー･ルアウ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ザ･ダイヤモンド･バラエティマスター",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ミッキーのマジカルミュージックワールド",
+            "times": [
+              "13:55",
+              "15:20",
+              "17:25",
+              "18:50"
+            ],
+            "priority": "medium",
+            "kind": "show-unknown",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      },
+      "TDS": {
+        "openHour": "09:00",
+        "closeHour": "21:00",
+        "shows": [
+          {
+            "name": "スカイ･フル･オブ･カラーズ",
+            "times": [
+              "20:25"
+            ],
+            "priority": "high",
+            "kind": "fireworks",
+            "tags": []
+          },
+          {
+            "name": "スパークリング･ジュビリー･セレブレーション",
+            "times": [
+              "11:30",
+              "14:00",
+              "16:00"
+            ],
+            "priority": "high",
+            "kind": "show-day",
+            "tags": []
+          },
+          {
+            "name": "【環境演出】スパークリング･ジュビリー･ナイト",
+            "times": [
+              "18:00",
+              "18:20",
+              "19:20",
+              "19:40",
+              "20:00",
+              "20:40",
+              "20:55"
+            ],
+            "priority": "low",
+            "kind": "environment",
+            "tags": []
+          },
+          {
+            "name": "ダッフィー＆フレンズのワンダフル･フレンドシップ",
+            "times": [],
+            "priority": null,
+            "kind": "show-restaurant",
+            "tags": [
+              "予約必須"
+            ]
+          },
+          {
+            "name": "ダンス･ザ･グローブ！",
+            "times": [
+              "12:50",
+              "14:35",
+              "16:55",
+              "18:40"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          },
+          {
+            "name": "ドリームス･テイク･フライト",
+            "times": [
+              "13:50",
+              "15:15",
+              "17:20",
+              "18:45"
+            ],
+            "priority": "medium",
+            "kind": "show-indoor",
+            "tags": [
+              "エントリー受付",
+              "プレミアアクセス"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
