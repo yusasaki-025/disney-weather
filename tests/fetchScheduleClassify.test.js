@@ -17,6 +17,8 @@ describe('classify (§0.95 季節イベント = high)', () => {
     expect(classify('ディズニー・クリスマス・グリーティング')).toEqual({ priority: 'high', kind: 'show-day' });
     // 正月限定パレード。名前に季節キーワードが無いので明示ルールで拾う
     expect(classify('ニューデイ、ニュードリームス')).toEqual({ priority: 'high', kind: 'parade-night' });
+    // ミニーのファンダーランドの演目 (Yuka さん指定で最重要)。城の環境演出は対象外のまま
+    expect(classify('ミニー＠ファンダーランド')).toEqual({ priority: 'high', kind: 'show-unknown' });
   });
 
   it('ルール未登録でも季節イベント名なら high (次のシーズンで窓が空にならない保険)', () => {
