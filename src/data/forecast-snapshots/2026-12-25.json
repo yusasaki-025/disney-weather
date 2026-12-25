@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25T11:05:20.677+09:00",
+  "sources": {
+    "jma": {
+      "2026-12-25": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 90,
+        "tempMax": 8,
+        "wbgtMax": null
+      },
+      "2026-12-26": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 9,
+        "wbgtMax": null
+      },
+      "2026-12-27": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 8,
+        "wbgtMax": null
+      },
+      "2026-12-28": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2026-12-29": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 13,
+        "wbgtMax": null
+      },
+      "2026-12-30": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2026-12-31": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 40,
+        "tempMax": 13,
+        "wbgtMax": null
+      },
+      "2027-01-01": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 40,
+        "tempMax": 12,
+        "wbgtMax": null
+      }
+    },
+    "open-meteo": {
+      "2026-12-25": {
+        "gustMax": 12.1,
+        "windMax": 4.84,
+        "popMax": 100,
+        "tempMax": 8.9,
+        "wbgtMax": 11.436860776117411
+      },
+      "2026-12-26": {
+        "gustMax": 9.1,
+        "windMax": 7.34,
+        "popMax": 76,
+        "tempMax": 9,
+        "wbgtMax": 9.747352282138902
+      },
+      "2026-12-27": {
+        "gustMax": 6.3,
+        "windMax": 3.54,
+        "popMax": 0,
+        "tempMax": 6.1,
+        "wbgtMax": 9.617777042625528
+      },
+      "2026-12-28": {
+        "gustMax": 6.3,
+        "windMax": 3.05,
+        "popMax": 0,
+        "tempMax": 8,
+        "wbgtMax": 11.2546321070954
+      },
+      "2026-12-29": {
+        "gustMax": 7.9,
+        "windMax": 3.58,
+        "popMax": 1,
+        "tempMax": 10,
+        "wbgtMax": 12.472726287961281
+      },
+      "2026-12-30": {
+        "gustMax": 7.1,
+        "windMax": 2.87,
+        "popMax": 2,
+        "tempMax": 9,
+        "wbgtMax": 11.205423853449274
+      },
+      "2026-12-31": {
+        "gustMax": 11.2,
+        "windMax": 3.31,
+        "popMax": 34,
+        "tempMax": 3.7,
+        "wbgtMax": 7.8297306756209135
+      },
+      "2027-01-01": {
+        "gustMax": 12.4,
+        "windMax": 5.55,
+        "popMax": 57,
+        "tempMax": 9.6,
+        "wbgtMax": 13.074601188726605
+      },
+      "2027-01-02": {
+        "gustMax": 26.7,
+        "windMax": 11.49,
+        "popMax": 5,
+        "tempMax": 8.9,
+        "wbgtMax": 9.040402486911411
+      },
+      "2027-01-03": {
+        "gustMax": 13.2,
+        "windMax": 4.32,
+        "popMax": 2,
+        "tempMax": 7.2,
+        "wbgtMax": 9.747352282138902
+      },
+      "2027-01-04": {
+        "gustMax": 13.4,
+        "windMax": 5.81,
+        "popMax": 1,
+        "tempMax": 10.4,
+        "wbgtMax": 12.886298673009053
+      },
+      "2027-01-05": {
+        "gustMax": 15.5,
+        "windMax": 2.75,
+        "popMax": 3,
+        "tempMax": 10.3,
+        "wbgtMax": 11.676385308937505
+      },
+      "2027-01-06": {
+        "gustMax": 7.1,
+        "windMax": 2.61,
+        "popMax": 15,
+        "tempMax": 7.1,
+        "wbgtMax": 10.222459557375942
+      },
+      "2027-01-07": {
+        "gustMax": 19,
+        "windMax": 8.14,
+        "popMax": 8,
+        "tempMax": 12.9,
+        "wbgtMax": 15.233757087586367
+      },
+      "2027-01-08": {
+        "gustMax": 18.9,
+        "windMax": 4,
+        "popMax": 5,
+        "tempMax": 13.3,
+        "wbgtMax": 15.375279918890314
+      },
+      "2027-01-09": {
+        "gustMax": 8.6,
+        "windMax": 4.11,
+        "popMax": 10,
+        "tempMax": 9.4,
+        "wbgtMax": 11.640827855775674
+      }
+    }
+  }
+}
