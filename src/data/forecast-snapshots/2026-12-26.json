@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T10:59:29.633+09:00",
+  "sources": {
+    "jma": {
+      "2026-12-26": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 8,
+        "wbgtMax": null
+      },
+      "2026-12-27": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 9,
+        "wbgtMax": null
+      },
+      "2026-12-28": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2026-12-29": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 12,
+        "wbgtMax": null
+      },
+      "2026-12-30": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 10,
+        "wbgtMax": null
+      },
+      "2026-12-31": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 50,
+        "tempMax": 13,
+        "wbgtMax": null
+      },
+      "2027-01-01": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 60,
+        "tempMax": 16,
+        "wbgtMax": null
+      },
+      "2027-01-02": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 10,
+        "wbgtMax": null
+      }
+    },
+    "open-meteo": {
+      "2026-12-26": {
+        "gustMax": 17.5,
+        "windMax": 7.65,
+        "popMax": 88,
+        "tempMax": 8.7,
+        "wbgtMax": 9.487213382806498
+      },
+      "2026-12-27": {
+        "gustMax": 6.3,
+        "windMax": 3.9,
+        "popMax": 2,
+        "tempMax": 6.8,
+        "wbgtMax": 10.054102409112614
+      },
+      "2026-12-28": {
+        "gustMax": 7.6,
+        "windMax": 5.08,
+        "popMax": 0,
+        "tempMax": 11,
+        "wbgtMax": 12.632089390718912
+      },
+      "2026-12-29": {
+        "gustMax": 6.9,
+        "windMax": 3.24,
+        "popMax": 0,
+        "tempMax": 10,
+        "wbgtMax": 12.259947456110265
+      },
+      "2026-12-30": {
+        "gustMax": 10.1,
+        "windMax": 4.02,
+        "popMax": 0,
+        "tempMax": 8.9,
+        "wbgtMax": 11.049976462931372
+      },
+      "2026-12-31": {
+        "gustMax": 10,
+        "windMax": 4.26,
+        "popMax": 72,
+        "tempMax": 3,
+        "wbgtMax": 8.208964442750657
+      },
+      "2027-01-01": {
+        "gustMax": 31.2,
+        "windMax": 13.16,
+        "popMax": 95,
+        "tempMax": 15.9,
+        "wbgtMax": 14.689979703519617
+      },
+      "2027-01-02": {
+        "gustMax": 23.6,
+        "windMax": 7.47,
+        "popMax": 2,
+        "tempMax": 8.4,
+        "wbgtMax": 10.637871771939508
+      },
+      "2027-01-03": {
+        "gustMax": 10.3,
+        "windMax": 3.72,
+        "popMax": 1,
+        "tempMax": 9.1,
+        "wbgtMax": 11.089433936204872
+      },
+      "2027-01-04": {
+        "gustMax": 4.9,
+        "windMax": 2.36,
+        "popMax": 0,
+        "tempMax": 8.9,
+        "wbgtMax": 11.69830614819076
+      },
+      "2027-01-05": {
+        "gustMax": 5.5,
+        "windMax": 2.46,
+        "popMax": 3,
+        "tempMax": 8.6,
+        "wbgtMax": 11.242050388600376
+      },
+      "2027-01-06": {
+        "gustMax": 8.8,
+        "windMax": 2.96,
+        "popMax": 6,
+        "tempMax": 4.8,
+        "wbgtMax": 8.53649810489468
+      },
+      "2027-01-07": {
+        "gustMax": 7.8,
+        "windMax": 1.82,
+        "popMax": 5,
+        "tempMax": 6.9,
+        "wbgtMax": 10.039274156506407
+      },
+      "2027-01-08": {
+        "gustMax": 4.2,
+        "windMax": 1.7,
+        "popMax": 6,
+        "tempMax": 9,
+        "wbgtMax": 11.939637016798331
+      },
+      "2027-01-09": {
+        "gustMax": 10.9,
+        "windMax": 7.24,
+        "popMax": 11,
+        "tempMax": 8,
+        "wbgtMax": 12.220423776028671
+      },
+      "2027-01-10": {
+        "gustMax": 10,
+        "windMax": 5.61,
+        "popMax": 13,
+        "tempMax": 9.3,
+        "wbgtMax": 11.004621196351573
+      }
+    }
+  }
+}
