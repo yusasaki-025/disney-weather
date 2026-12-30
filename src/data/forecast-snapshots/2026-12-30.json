@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T11:22:32.986+09:00",
+  "sources": {
+    "jma": {
+      "2026-12-30": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 10,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2026-12-31": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 70,
+        "tempMax": 10,
+        "wbgtMax": null
+      },
+      "2027-01-01": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 50,
+        "tempMax": 14,
+        "wbgtMax": null
+      },
+      "2027-01-02": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 10,
+        "wbgtMax": null
+      },
+      "2027-01-03": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 9,
+        "wbgtMax": null
+      },
+      "2027-01-04": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2027-01-05": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 20,
+        "tempMax": 11,
+        "wbgtMax": null
+      },
+      "2027-01-06": {
+        "gustMax": null,
+        "windMax": null,
+        "popMax": 30,
+        "tempMax": 11,
+        "wbgtMax": null
+      }
+    },
+    "open-meteo": {
+      "2026-12-30": {
+        "gustMax": 11.8,
+        "windMax": 6.23,
+        "popMax": 0,
+        "tempMax": 9.2,
+        "wbgtMax": 10.982873944578994
+      },
+      "2026-12-31": {
+        "gustMax": 8.5,
+        "windMax": 3.9,
+        "popMax": 92,
+        "tempMax": 10,
+        "wbgtMax": 13.147820341852194
+      },
+      "2027-01-01": {
+        "gustMax": 23.4,
+        "windMax": 10.04,
+        "popMax": 95,
+        "tempMax": 15.3,
+        "wbgtMax": 16.094932651949545
+      },
+      "2027-01-02": {
+        "gustMax": 9.9,
+        "windMax": 2.9,
+        "popMax": 2,
+        "tempMax": 7.7,
+        "wbgtMax": 10.237292153616242
+      },
+      "2027-01-03": {
+        "gustMax": 11.5,
+        "windMax": 4.33,
+        "popMax": 0,
+        "tempMax": 7.5,
+        "wbgtMax": 9.752332425858647
+      },
+      "2027-01-04": {
+        "gustMax": 5.4,
+        "windMax": 2.51,
+        "popMax": 0,
+        "tempMax": 7.6,
+        "wbgtMax": 10.700853303864447
+      },
+      "2027-01-05": {
+        "gustMax": 5.6,
+        "windMax": 1.65,
+        "popMax": 1,
+        "tempMax": 9.2,
+        "wbgtMax": 11.322108062410168
+      },
+      "2027-01-06": {
+        "gustMax": 5.5,
+        "windMax": 1.86,
+        "popMax": 21,
+        "tempMax": 7,
+        "wbgtMax": 10.268312651153053
+      },
+      "2027-01-07": {
+        "gustMax": 7.1,
+        "windMax": 2.91,
+        "popMax": 25,
+        "tempMax": 4.9,
+        "wbgtMax": 8.316626011692014
+      },
+      "2027-01-08": {
+        "gustMax": 6.2,
+        "windMax": 2.83,
+        "popMax": 2,
+        "tempMax": 5.8,
+        "wbgtMax": 8.712870883415539
+      },
+      "2027-01-09": {
+        "gustMax": 8.4,
+        "windMax": 3.11,
+        "popMax": 0,
+        "tempMax": 8.4,
+        "wbgtMax": 10.649474321205743
+      },
+      "2027-01-10": {
+        "gustMax": 5.8,
+        "windMax": 2.15,
+        "popMax": 0,
+        "tempMax": 8.5,
+        "wbgtMax": 11.93890663803206
+      },
+      "2027-01-11": {
+        "gustMax": 10.4,
+        "windMax": 4.81,
+        "popMax": 8,
+        "tempMax": 14.1,
+        "wbgtMax": 16.541423315172267
+      },
+      "2027-01-12": {
+        "gustMax": 13,
+        "windMax": 5.58,
+        "popMax": 10,
+        "tempMax": 8.7,
+        "wbgtMax": 10.657873113038477
+      },
+      "2027-01-13": {
+        "gustMax": 10.9,
+        "windMax": 4.03,
+        "popMax": 15,
+        "tempMax": 8.5,
+        "wbgtMax": 11.341625190967786
+      },
+      "2027-01-14": {
+        "gustMax": 7.7,
+        "windMax": 5.35,
+        "popMax": 26,
+        "tempMax": 7.9,
+        "wbgtMax": 9.422861369122788
+      }
+    }
+  }
+}
